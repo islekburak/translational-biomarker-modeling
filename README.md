@@ -8,13 +8,13 @@ The aim is to develop reproducible workflows for analyzing molecular and clinica
 
 ### Survival Analysis in Public Cancer Cohorts
 
-Implementation of Kaplan–Meier survival analysis and Cox proportional hazards models using publicly available cancer datasets.
+Implementation of Kaplan–Meier survival analysis and Cox proportional hazards models using publicly available cancer cohort datasets.
 
 Planned analyses include:
 
 - Kaplan–Meier survival curves
 - Cox proportional hazards regression
-- biomarker candidate exploration
+- candidate biomarker exploration
 
 Tools used:
 
@@ -24,6 +24,14 @@ Tools used:
 - matplotlib
 - seaborn
 
+## Repository Structure
+
+scripts/ – analysis scripts for survival modeling  
+data/ – example datasets or simulated cohorts  
+notebooks/ – exploratory analyses (planned)
+
 ## Motivation
 
-These projects aim to simulate biomarker discovery workflows commonly used in translational biomedical research and clinical cohort studies and are developed as part of my ongoing exploration of computational approaches for biomarker discovery and validation.
+These projects aim to simulate biomarker discovery workflows commonly used in translational biomedical research and clinical cohort studies.
+
+The repository serves as an ongoing exploration of computational approaches for biomarker discovery and validation.
